@@ -1,0 +1,45 @@
+:root {
+  --ivory: #fbf6ec;
+  --ivory-deep: #f3ead9;
+  --maroon: #6e1e31;
+  --maroon-deep: #3f1220;
+  --maroon-soft: #8a2c42;
+  --gold: #c9a24b;
+  --gold-soft: #e6cd8a;
+  --emerald: #1f4d3b;
+  --ink: #2a1a15;
+  --ink-soft: #6b564b;
+
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "Jost", sans-serif;
+  --font-caption: "Poppins", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  overflow-x: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
