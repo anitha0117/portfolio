@@ -82,6 +82,7 @@
     opacity: 0;
     transform: translateY(18px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -224,6 +225,21 @@
 }
 
 .about-quote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.5rem;
+  color: var(--maroon);
+  text-align: center;
+  max-width: 560px;
+  margin: 0 auto;
+  line-height: 1.5;
+  position: relative;
+  padding-top: 8px;
+}
+
+.about-quote2 {
+  display: flex;
+  flex-direction: row;
   font-family: var(--font-display);
   font-style: italic;
   font-size: 1.5rem;
@@ -407,13 +423,11 @@
   justify-content: center;
   gap: 10px;
   color: var(--gold);
-  background: repeating-linear-gradient(
-    135deg,
-    rgba(201, 162, 75, 0.08),
-    rgba(201, 162, 75, 0.08) 10px,
-    transparent 10px,
-    transparent 20px
-  );
+  background: repeating-linear-gradient(135deg,
+      rgba(201, 162, 75, 0.08),
+      rgba(201, 162, 75, 0.08) 10px,
+      transparent 10px,
+      transparent 20px);
 }
 
 .gallery-placeholder-icon {
@@ -651,7 +665,9 @@
   }
 
   .contact-grid {
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
   }
 
   .hero {

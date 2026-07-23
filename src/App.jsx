@@ -1,12 +1,21 @@
 import StitchDivider from "./StitchDivider";
 import Carousel from "./Carousel";
 import "./App.css";
-
+import Pic1 from './assets/Pic1.jpeg'
+import Pic2 from './assets/Pic2.jpeg'
+import Pic3 from './assets/Pic3.jpeg'
+import Pic4 from './assets/Pic4.jpeg'
+import Pic5 from './assets/Pic5.jpeg'
+import Pic6 from './assets/Pic6.jpeg'
+import Pic7 from './assets/Pic7.jpeg'
+import Pic8 from './assets/Pic8.jpeg'
+import Pic9 from './assets/Pic9.jpeg'
+import ProfileImage from './assets/ProfileImage.jpeg'
 // ---- Your portrait for the hero section ----
 // 1. Put your photo at src/assets/anitha.jpg (or .png)
 // 2. Uncomment the import below and set HERO_PHOTO to it.
 // import anithaPhoto from "./assets/anitha.jpg";
-const HERO_PHOTO = null; // e.g. anithaPhoto
+const HERO_PHOTO = ProfileImage; // e.g. anithaPhoto
 
 // ---- Customer work carousel (up to 20 photos) ----
 // 1. Put your photos in src/assets/gallery/ (e.g. blouse-01.jpg ... blouse-20.jpg)
@@ -14,26 +23,15 @@ const HERO_PHOTO = null; // e.g. anithaPhoto
 //    for any slot without a photo yet — it will show a placeholder frame).
 // import blouse01 from "./assets/gallery/blouse-01.jpg";
 const GALLERY = [
-  { src: null, caption: "Bridal blouse — zari & bead work" },
-  { src: null, caption: "Designer blouse — mirror work" },
-  { src: null, caption: "Full bridal set — stone & sequin work" },
-  { src: null, caption: "Lehenga border — thread work" },
-  { src: null, caption: "Saree pallu — zari work" },
-  { src: null, caption: "Neckline design — bead work" },
-  { src: null, caption: "Sleeve pattern — sequin work" },
-  { src: null, caption: "Bridal blouse — stone work" },
-  { src: null, caption: "Customized outfit — mixed embroidery" },
-  { src: null, caption: "Designer blouse — thread work" },
-  { src: null, caption: "Bridal blouse — mirror work" },
-  { src: null, caption: "Lehenga panel — bead & zari work" },
-  { src: null, caption: "Saree border — sequin work" },
-  { src: null, caption: "Neckline design — stone work" },
-  { src: null, caption: "Full bridal set — zari work" },
-  { src: null, caption: "Designer blouse — bead work" },
-  { src: null, caption: "Customized outfit — thread work" },
-  { src: null, caption: "Bridal blouse — sequin & mirror work" },
-  { src: null, caption: "Sleeve pattern — stone work" },
-  { src: null, caption: "Saree blouse piece — zari work" },
+  { src: Pic1, caption: "Bridal blouse — zari & bead work" },
+  { src: Pic2, caption: "Designer blouse — mirror work" },
+  { src: Pic3, caption: "Full bridal set — stone & sequin work" },
+  { src: Pic4, caption: "Lehenga border — thread work" },
+  { src: Pic5, caption: "Saree pallu — zari work" },
+  { src: Pic6, caption: "Neckline design — bead work" },
+  { src: Pic7, caption: "Sleeve pattern — sequin work" },
+  { src: Pic8, caption: "Bridal blouse — stone work" },
+  { src: Pic9, caption: "Customized outfit — mixed embroidery" },
 ];
 
 const CRAFT = [
@@ -73,7 +71,7 @@ const SPECIALIZATIONS = [
 ];
 
 const STATS = [
-  { value: "158", label: "Orders Completed" },
+  { value: "200 +", label: "Orders Completed" },
   { value: "40", label: "Bridal Orders" },
   { value: "4", label: "Years in Aari Work" },
   { value: "4 days", label: "Minimum Delivery" },
@@ -82,8 +80,8 @@ const STATS = [
 // ---- Contact details for orders ----
 // Replace these with your real email and Instagram username.
 const CONTACT = {
-  email: "your-email@example.com",
-  instagramHandle: "your_instagram_handle",
+  email: "anusri0117@gmail.com",
+  instagramHandle: "https://www.instagram.com/aniba_by157?igsh=MXY2aWN6NmcxdngzZw==",
 };
 
 const EXTRA_SKILLS = [
@@ -149,11 +147,11 @@ function App() {
           </div>
           <p className="hero-eyebrow">Aari Embroidery &amp; Bridal Fashion Design</p>
           <h1 className="hero-name">
-            A. <span className="hero-name-italic">Anitha</span>
+            <span className="hero-name-italic">Anitha</span>
           </h1>
           <p className="hero-place">Rajapalayam Taluk, Chokkanathanputhur</p>
           <p className="hero-line">
-            158 orders stitched with care, 40 of them worn down the aisle.
+            200 + orders stitched with care, 40 of them worn down the aisle.
           </p>
           <div className="hero-stats">
             {STATS.map((s) => (
@@ -174,20 +172,27 @@ function App() {
           <h2 className="section-title">A little about my journey</h2>
           <div className="about-grid">
             <p className="about-text">
-              Hi, I'm Anitha — 26 years old, from Chokkanathanputhur in Rajapalayam
-              Taluk. I completed my 12th standard and trained in beautician work,
-              alongside a photography course. Fashion designing is what I'm most
-              drawn to, and I'm currently learning it further online.
+              Hi, I'm Anitha, a skilled Aari artisan with a passion for fashion designing. Alongside my expertise in Aari work, I have training in beautician services and photography, and I'm continuously enhancing my fashion designing skills through online learning.
             </p>
             <p className="about-text">
-              My Aari work journey began in 2022. Over four years, I've completed
-              158 orders — 40 of them bridal — and I always aim for perfect
-              finishing and on-time delivery, with a minimum turnaround of 4 days.
+              Since starting my Aari work journey in 2022, I've successfully completed 200 + orders, including 40 bridal projects. I specialize in delivering high-quality craftsmanship with excellent finishing and reliable on-time delivery, with a minimum turnaround time of 4 days.
             </p>
           </div>
           <p className="about-quote">
-            "My goal is to build a successful career in the beauty and fashion
-            field."
+            Turning every outfit into a masterpiece with elegant and handcrafted Aari embroidery.
+          </p>
+          <div className="about-quote2">
+            <p>
+              💎 Specialized in:
+              👰 Bridal Blouse Aari Work
+              🌸 Designer Blouse Embroidery
+              ✨ Custom Aari Designs
+              🎨 Neat Finishing & Premium Quality
+              ⏰ On-Time Delivery
+            </p>
+          </div>
+          <p>
+            With experience in creating beautifully handcrafted designs, I focus on precision, creativity, and customer satisfaction. Every stitch is crafted with care to make your special outfit truly unique
           </p>
         </div>
       </section>
@@ -318,7 +323,7 @@ function App() {
               </span>
               <span className="contact-text">
                 <span className="contact-label">Email</span>
-                <span className="contact-value">{CONTACT.email}</span>
+                <span className="contact-value">Send Mail</span>
               </span>
             </a>
 
@@ -337,7 +342,7 @@ function App() {
               </span>
               <span className="contact-text">
                 <span className="contact-label">Instagram</span>
-                <span className="contact-value">@{CONTACT.instagramHandle}</span>
+                <span className="contact-value">Visit Page</span>
               </span>
             </a>
           </div>
@@ -349,11 +354,10 @@ function App() {
         <div className="closing-inner">
           <p className="closing-eyebrow">Creative &amp; hardworking</p>
           <p className="closing-text">
-            I like learning new things and improving my skills. I'm passionate
-            about my work and always try to give my best in everything I do.
+            Turning ideas into exceptional digital experiences with creativity, quality, and commitment. Feel free to contact us for orders or project inquiries—we're here to bring your vision to life.
           </p>
           <h2 className="closing-thanks">Thank You</h2>
-          <p className="closing-signature">— A. Anitha</p>
+          <p className="closing-signature">Anitha</p>
         </div>
       </section>
     </main>
